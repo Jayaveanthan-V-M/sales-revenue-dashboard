@@ -2,7 +2,7 @@
 
 An interactive dashboard to analyze sales and revenue data, built for the Thiranex Data Analytics internship (Task 1).
 
-**Live demo:** https://YOUR-USERNAME.github.io/sales-revenue-dashboard/
+**Live demo:** https://Jayaveanthan-V-M.github.io/sales-revenue-dashboard/
 
 ## Features
 - Import data from a CSV file (or use the built-in sample data)
